@@ -1,0 +1,31 @@
+terraform init
+terraform fmt
+terraform validate
+terraform plan
+terraform apply
+
+Access the app:
+
+terraform output frontend_alb_dns
+
+Open:
+
+http://<frontend-alb-dns>
+
+Destroy after practice:
+
+terraform destroy
+
+
+Important Notes:
+
+This Terraform version intentionally uses hardcoded DB password via Terraform variable because your sandbox blocked IAM Role creation.
+
+Production improvement:
+
+Use AWS Secrets Manager
+Use EC2 IAM Role
+Use SSM Session Manager
+Use HTTPS with ACM
+Use Route53 custom domain
+Use CloudWatch Logs

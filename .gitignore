@@ -1,0 +1,9 @@
+@"
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+aws config.txt
+.env
+.env.*
+"@ | Out-File -Encoding utf8 .gitignore
