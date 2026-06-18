@@ -2,7 +2,6 @@
 .terraform/
 *.tfstate
 *.tfstate.*
-terraform.tfvars
 aws config.txt
 .env
 .env.*
